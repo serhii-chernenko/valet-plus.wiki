@@ -1,0 +1,1 @@
+Go here for the [original Valet+ documentation](https://github.com/weprovide/valet-plus/wiki).
